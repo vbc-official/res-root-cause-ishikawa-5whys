@@ -1,0 +1,17 @@
+{
+  "name": "res-root-cause-ishikawa-5whys",
+  "displayName": "Combining Fishbone (Ishikawa) Diagrams with Iterative 5-Whys Analysis (Kết hợp biểu đồ xương cá Ishikawa với phân tích 5-Whys lặp)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-root-cause-ishikawa-5whys",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Combining Fishbone (Ishikawa) Diagrams with Iterative 5-Whys Analysis | Kết hợp biểu đồ xương cá Ishikawa với phân tích 5-Whys lặp - Chẩn đoán sự cố vận hành",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-root-cause-ishikawa-5whys (Kết hợp biểu đồ xương cá Ishikawa với phân tích 5-Whys lặp) to my current task",
+    "Validate inputs and checklist for res-root-cause-ishikawa-5whys"
+  ]
+}
